@@ -29,6 +29,17 @@ Suricata on the ATTACK interface, in IDS (detection only) mode.
 Verified with a self-hosted test page that triggers
 `GPL ATTACK_RESPONSE id check returned root`.
 
+## Screenshots
+
+### Firewall rules
+![Firewall rules](screenshots/firewall-rules.png)
+
+### Blocked traffic in Live View
+![Live View](screenshots/live-view-block.png)
+
+### Suricata alerts
+![Suricata alerts](screenshots/suricata-alert.png)
+
 ## Troubleshooting notes
 
 - **Block rule not matching:** the `HOME_NET` alias was empty, so Kali could
